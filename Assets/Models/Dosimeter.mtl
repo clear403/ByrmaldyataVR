@@ -1,0 +1,21 @@
+newmtl RbBlue
+Kd 0.004 0.1413 0.4125
+Pm 0.0
+Pr 0.45
+Ns 110
+d 1.0
+
+newmtl RbGlass
+Kd 0.5776 0.7231 0.807
+Pm 0.0
+Pr 0.1
+Ns 180
+d 0.35
+
+newmtl RbGraphite
+Kd 0.0242 0.0242 0.0262
+Pm 0.0
+Pr 0.6
+Ns 80
+d 1.0
+

@@ -1,0 +1,14 @@
+newmtl RbGraphite
+Kd 0.0242 0.0242 0.0262
+Pm 0.0
+Pr 0.6
+Ns 80
+d 1.0
+
+newmtl RbMidGrey
+Kd 0.3663 0.3613 0.3763
+Pm 0.0
+Pr 0.55
+Ns 89
+d 1.0
+

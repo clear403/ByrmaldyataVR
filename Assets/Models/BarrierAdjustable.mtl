@@ -1,0 +1,28 @@
+newmtl RbBlue
+Kd 0.004 0.1413 0.4125
+Pm 0.0
+Pr 0.45
+Ns 110
+d 1.0
+
+newmtl RbDarkGrey
+Kd 0.1248 0.1144 0.1221
+Pm 0.0
+Pr 0.5
+Ns 100
+d 1.0
+
+newmtl RbGraphite
+Kd 0.0242 0.0242 0.0262
+Pm 0.0
+Pr 0.6
+Ns 80
+d 1.0
+
+newmtl RbMidGrey
+Kd 0.3663 0.3613 0.3763
+Pm 0.0
+Pr 0.55
+Ns 89
+d 1.0
+
